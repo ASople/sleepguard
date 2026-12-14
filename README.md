@@ -1,5 +1,10 @@
 # SleepGuard — Smart PC Auto-Shutdown for Windows
 
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white)](https://github.com/ASople/sleepguard)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](LICENSE)
+[![Support](https://img.shields.io/badge/Support-DonationAlerts-F57D07?logo=ko-fi&logoColor=white)](https://www.donationalerts.com/r/yolitt1)
+
 > Smarter than `Win+R → shutdown -s -t`. Automatically shuts down, sleeps, hibernates, or locks your PC **the moment your game finishes downloading, an app closes, CPU usage drops, a timer ends, or you step away**.
 
 ---
@@ -81,4 +86,4 @@ py -m unittest discover -s tests -v
 If SleepGuard saved your PC from running all night:
 
 - ⭐ **Star** this repository on GitHub!
-- 💖 Support link: *`[Add your Ko-fi / Boosty / Buy Me a Coffee link here and in .github/FUNDING.yml]`*
+- 💖 [![Support on DonationAlerts](https://img.shields.io/badge/Donate-DonationAlerts-F57D07?style=for-the-badge)](https://www.donationalerts.com/r/yolitt1) — [donationalerts.com/r/yolitt1](https://www.donationalerts.com/r/yolitt1)
