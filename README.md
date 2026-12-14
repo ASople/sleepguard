@@ -1,11 +1,24 @@
 # SleepGuard — Smart PC Auto-Shutdown for Windows
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white)](https://github.com/ASople/sleepguard)
+[![Download Release](https://img.shields.io/badge/Download-SleepGuard.exe%20v1.0.0-10B981?logo=windows&logoColor=white)](https://github.com/ASople/sleepguard/releases/latest)
+[![CI](https://github.com/ASople/sleepguard/actions/workflows/ci.yml/badge.svg)](https://github.com/ASople/sleepguard/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](LICENSE)
 [![Support](https://img.shields.io/badge/Support-DonationAlerts-F57D07?logo=ko-fi&logoColor=white)](https://www.donationalerts.com/r/yolitt1)
 
 > Smarter than `Win+R → shutdown -s -t`. Automatically shuts down, sleeps, hibernates, or locks your PC **the moment your game finishes downloading, an app closes, CPU usage drops, a timer ends, or you step away**.
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshot-main.png" alt="SleepGuard Main Window — Live Download Monitor" width="760">
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-warning.png" alt="SleepGuard 60-Second Topmost Warning Dialog" width="460">
+</p>
 
 ---
 
@@ -37,6 +50,15 @@
 
 ## Quick Start
 
+### Option 1: Download Ready-to-Run `.exe` (Recommended for Windows)
+
+No Python installation required:
+
+1. Download **`SleepGuard.exe`** from the **[Latest Release](https://github.com/ASople/sleepguard/releases/latest)**.
+2. Run `SleepGuard.exe` (enable **Dry-Run Mode** first to test safely without shutting down your PC).
+
+### Option 2: Run from Source
+
 Requires **Python 3.10+** on Windows and a single lightweight dependency (`psutil`).
 
 1. Install dependency:
@@ -53,11 +75,11 @@ Requires **Python 3.10+** on Windows and a single lightweight dependency (`psuti
 
 ## Build a Standalone `.exe` (Optional)
 
-To package SleepGuard into a single portable `SleepGuard.exe` (great for GitHub Releases):
+To package SleepGuard into a single portable `SleepGuard.exe`:
 
 ```powershell
 py -m pip install pyinstaller
-py -m PyInstaller --onefile --noconsole --name SleepGuard --icon=assets/sleepguard.ico --add-data "assets;assets" main.py
+py -m PyInstaller --onefile --noconsole --name SleepGuard --icon=assets/sleepguard.ico --add-data "assets\sleepguard.png;assets" --add-data "assets\sleepguard.ico;assets" main.py
 ```
 
 The executable will be created at `dist\SleepGuard.exe`.
